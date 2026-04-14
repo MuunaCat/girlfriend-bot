@@ -1,0 +1,16 @@
+{
+  "name": "girlfriend-bot",
+  "version": "1.0.0",
+  "description": "Daily good luck + weather bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.13",
+    "discord.js": "^14.15.3",
+    "node-cron": "^3.0.3",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5"
+  }
+}
